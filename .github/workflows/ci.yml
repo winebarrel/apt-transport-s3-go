@@ -24,7 +24,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
       - name: Test
         run: make vet test
       - name: Upload coverage to Codecov
